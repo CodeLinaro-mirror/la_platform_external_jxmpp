@@ -2,11 +2,12 @@ name: "jxmpp"
 description: "A minimal, modular Java library for XMPP parsing, JID handling, and stanza construction."
 
 third_party {
-  url {
-    type: GIT
-    value: "https://github.com/igniterealtime/jxmpp"
+  identifier {
+    type: "Git"
+    value: "https://github.com/igniterealtime/jxmpp.git"
+    version: "8a9d9e76b989affb873251415bc55fab8c0ae885"
+    closest_version: "v1.1.0"
   }
-  version: "1.1.0"
   last_upgrade_date { year: 2025 month: 5 day: 5 }
   license_type: NOTICE
 }
